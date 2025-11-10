@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Selaiah Radio",
+    "slug": "selaiah-radio",
+    "version": "2.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "selaiah-radio",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#5477EF",
+    "primaryColor": "#5477EF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.selaiah.radio",
+      "buildNumber": "6",
+      "backgroundColor": "#5477EF"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#5477EF"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.selaiah.radio",
+      "versionCode": 6,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "WAKE_LOCK"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png",
+      "backgroundColor": "#5477EF"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#5477EF"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_BACKEND_URL": "https://multi-os-radio.preview.emergentagent.com"
+    },
+    "notification": {
+      "icon": "./assets/images/notification-icon.png",
+      "color": "#5477EF"
+    }
+  }
+}
